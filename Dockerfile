@@ -8,7 +8,8 @@ LABEL maintainer="teamlead@example.com"
 RUN rm -rf /usr/share/nginx/html/*
 
 # Copy built site
-COPY dist/ /usr/share/nginx/html/
+COPY src/dist/ /usr/share/nginx/html/
+
 
 # Expose port
 EXPOSE 80
