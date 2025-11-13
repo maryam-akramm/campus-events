@@ -1,12 +1,16 @@
 {
   "name": "campus-events",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Campus Event Management Website",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "parcel build src/index.html --dist-dir dist",
+    "build:all": "parcel build src/*.html --dist-dir dist",
+    "start": "parcel src/index.html --open"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  }
 }
