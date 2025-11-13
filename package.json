@@ -1,12 +1,16 @@
 {
   "name": "campus-events",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Campus Events Project",
   "scripts": {
+    "build:all": "parcel build src/*.html --dist-dir dist",
+    "start": "parcel src/index.html --port 1234",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  }
 }
